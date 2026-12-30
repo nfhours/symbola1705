@@ -2,17 +2,18 @@
  "slug": "symbola1705",
  "title": {
   "original": "Symbola et emblemata",
-  "ru": "Символы и емблемата (1705)",
+  "ru": "Символы и эмблемы (1705)",
   "en": "Symbols and Emblems (1705)",
   "fr": "Symboles et emblèmes (1705)"
  },
  "author": "",
+ "place": "Amsterdam",
  "year": 1705,
  "libThumb": "lib-thumb.webp",
  "libTitle": {
-  "ru": "Символы и емблемата (1705)",
-  "en": "Symbols and Emblems (1705)",
-  "fr": "Symboles et emblèmes (1705)"
+  "ru": "Символы и эмблемы",
+  "en": "Symbols and Emblems",
+  "fr": "Symboles et emblèmes"
  },
  "libDesc": {
   "ru": "840 маленьких гравюр с девизами на восьми языках. Напечатана для России по указу Петра Великого",
@@ -56,7 +57,7 @@
    "BOOK": [
     {
      "t": "",
-     "h": "<h1 data-anchor=\"h\">Символы и емблемата</h1><p class=\"ic-sym-lead\">Амстердам, 1705 год</p><p class=\"ic-sym-lead\">Книга готовых знаков. В ней 840 маленьких картинок, и у каждой короткий девиз на восьми языках, первым идёт русский. Её напечатали для России по указу Петра.</p><img class=\"ic-sym-tt\" src=\"{base}kniga/titul.webp\" width=\"1100\" height=\"1530\" decoding=\"async\" alt=\"Титул книги с портретом Петра\">"
+     "h": "<h1 data-anchor=\"h\">Символы и эмблемы</h1><p class=\"ic-sym-lead\">Амстердам, 1705 год</p><p class=\"ic-sym-lead\">Книга готовых знаков. В ней 840 маленьких картинок, и у каждой короткий девиз на восьми языках, первым идёт русский. Её напечатали для России по указу Петра.</p><img class=\"ic-sym-tt\" src=\"{base}kniga/titul.webp\" width=\"1100\" height=\"1530\" decoding=\"async\" alt=\"Титул книги с портретом Петра\">"
     },
     {
      "t": "Как читать",
