@@ -1,6 +1,6 @@
 # symbola1705
 
-Data for the book «Symbola et emblemata», Amsterdam, 1705 («Символы и емблемата») of https://github.com/nfhours/library.
+Data for the book «Symbola et emblemata», Amsterdam, 1705 («Символы и эмблемы») of https://github.com/nfhours/library.
 Published via GitHub Pages: https://nfhours.github.io/symbola1705/
 
 Source scans (public domain): Getty Research Institute via Internet Archive, https://archive.org/details/symbolaetemblema00lafe
